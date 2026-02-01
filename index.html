@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Facebook Login</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <!-- <section class="main-wrapper">
+      <div class="branding">
+        <h1 class="logo">Facebook</h1>
+        <h2 class="text">
+          Connect with friends and the world around you on Facebook.
+        </h2>
+      </div>
+
+      <div class="panel">
+        <form class="login-form">
+          <input
+            id="loginUser"
+            type="text"
+            name="username"
+            placeholder="Email address or phone number"
+            autocomplete="off"
+          />
+          <input
+            id="loginPass"
+            type="password"
+            name="password"
+            placeholder="Password"
+          />
+
+          <div class="show-pass">
+            <input type="checkbox" id="showPassword" />
+            <label for="showPassword">Show Password</label>
+          </div>
+
+          <p id="passMessage">Password should be more than 6 characters</p>
+
+          <input class="log-in-button" type="submit" value="Log In" />
+        </form>
+
+        <a class="forgot" href="#">Forget Password?</a>
+        <hr />
+        <a class="register-button" href="#">Create New Account</a>
+      </div>
+
+      <div class="bottom-link">
+        <a class="page" href="#">Create a Page</a>
+        <p>for a celebrity, brand or business.</p>
+      </div>
+    </section>
+  </body>
+</html> -->
+
+    <section class="main-wrapper">
+      <div class="branding">
+        <h1 class="logo">Facebook</h1>
+
+        <h2 class="tlogo">
+          Connect with friends and the world around you on Facebook.
+        </h2>
+      </div>
+    </section>
+
+    <div class="panel">
+      <form onsubmit="return validationLogIn();" action="fb.html">
+        <input
+          id="loginUser"
+          type="text"
+          name="username"
+          placeholder="Email address or phone number"
+          autocomplete="off"
+        />
+
+        <input
+          id="loginPass"
+          type="password"
+          name="password"
+          placeholder="Password"
+        />
+
+        <div class="show-pass">
+          <input type="checkbox" id="showPassword" />
+          <label for="showPassword">Show Password</label>
+        </div>
+
+        <div id="passMessage">
+          <p id="length" class="invalid">
+            <!-- Password should be more than <strong>6 characters</strong> -->
+          </p>
+        </div>
+
+        <input class="log-in-button" type="submit" value="Log In" />
+      </form>
+      <a class="forgot" href="#">Forget Password?</a>
+      <hr />
+      <a class="register-button" href="signup.html"> Create New Account </a>
+      <div class="bottom-link">
+        <a class="page" href="#">Create a Page</a>
+        <p>for a celebrity, brand or business.</p>
+      </div>
+    </div>
+  </body>
+</html>
